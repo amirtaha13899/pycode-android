@@ -1,0 +1,1 @@
+PyCode bundles third-party assets.
